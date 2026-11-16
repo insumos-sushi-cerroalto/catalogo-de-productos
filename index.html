@@ -401,28 +401,30 @@
         const products = [
             //Combos
             { id: 71, name: "Combo Basico para Sushi en Casa", price: 9000, category: "combos", stock: 3, unit: "pack", image: "images/products/combo-basico-para-sushi.png" },
+            { id: 73, name: "Panko Amarillo JapoFood 1 Kg", price: 2990, category: "Pankos", previousPrice: 3500, stock: 10, unit: "kg", image: "images/products/panko-amarillo-japofood.jpeg", offer: true },
 
             // Algas - BESTSELLER
             { id: 1, name: "Alga Nori x 100 unidades", price: 11000, category: "algas", stock: 8, unit: "pack", image: "images/products/alga-nori.png", bestseller: true },
             { id: 2, name: "Alga Nori x 50 unidades", price: 6000, category: "algas", stock: 400, unit: "pack", image: "images/products/alga-nori-10u.png",  },
-            { id: 3, name: "Alga Nori x 10 unidades", price: 1500, category: "algas", stock: 800, unit: "unidad", image: "images/products/alga-nori-10u.png", bestseller: true },
+            { id: 3, name: "Alga Nori x 10 unidades", price: 1500, category: "algas", stock: 800, unit: "unidad", image: "images/products/alga-nori-10u.png",  },
             
             // Arroz
-            { id: 68, name: "Arroz Parral 1 Kg", price: 1390, category: "arroz", stock: 50, unit: "kg", image: "images/products/arroz-parral-1kg.jpeg", new: true },
+            { id: 68, name: "Arroz Parral 1 Kg", price: 1390, previousPrice: 1900, category: "arroz", stock: 50, unit: "kg", image: "images/products/arroz-parral-1kg.jpeg", offer: true },
             { id: 5, name: "Arroz Tucapel 2 Kg", price: 3800, category: "arroz", stock: 12, unit: "kg", image: "images/products/arroz-tucapel-2kg.png" },
             { id: 58, name: "Arroz Tucapel 1 Kg", price: 2000, category: "arroz", stock: 4, unit: "kg", image: "images/products/arroz-tucapel-1kg.png" },
             
             // Congelados - Proteinas - BESTSELLER
-            { id: 6, name: "Camaron Eco Sea Garden 36/40 x 1 kg", price: 8500, category: "congelados", stock: 0, unit: "kg", image: "images/products/camaron-eco-sea-garden.jpg" },
+            { id: 6, name: "Camaron Gag 36/40 x 1 kg", price: 8500, category: "congelados", stock: 10, unit: "kg", image: "images/products/camaron-gap.png" },
             { id: 47, name: "Camaron Jetro 36/40 x 1 Kg", price: 8500, category: "congelados", stock: 10, unit: "kg", image: "images/products/camaron-jetro.png", bestseller: true },
             { id: 53, name: "Camaron Better Food 36/40 x 1 Kg", price: 8500, category: "congelados", stock: 15, unit: "kg", image: "images/products/camaron-betterfood.jpeg", new: true },
             { id: 7, name: "Kanikama 500 grs", price: 2000, category: "congelados", stock: 20, unit: "500g", image: "images/products/kanikama.jpg" },
+            { id: 74, name: "Pechuga Deshuesada", price: 4900, category: "congelados", stock: 10, unit: "kg", image: "images/products/pechuga-deshuesada.webp", new: true },
+
 
             // Quesos
-            { id: 14, name: "Queso Crema Rafulco 1,36 kg", price: 11500, category: "quesos", stock: 0, unit: "unidad", image: "images/products/queso-crema-rafulco.jpg" },
-            { id: 57, name: "Queso Crema Toshiko 1,36 kg", price: 12500, category: "quesos", stock: 10, unit: "unidad", image: "images/products/queso-crema-toshiko.png", new: true },            
-            { id: 15, name: "Queso Crema Reny Picot 1,36 kg", price: 13500, category: "quesos", stock: 10, unit: "unidad", image: "images/products/queso-crema-renypicot.jpg", bestseller: true },
             { id: 70, name: "Queso Crema Rafulco 190 gr", price: 2500, category: "quesos", stock: 3, unit: "gr", image: "images/products/queso-crema-rafulco-190gr.jpg", new: true },
+            { id: 57, name: "Queso Crema Toshiko 1,36 kg", price: 12500, category: "quesos", stock: 10, unit: "unidad", image: "images/products/queso-crema-toshiko.png", bestseller: true },            
+            { id: 15, name: "Queso Crema Reny Picot 1,36 kg", price: 13500, category: "quesos", stock: 10, unit: "unidad", image: "images/products/queso-crema-renypicot.jpg", bestseller: true },
 
             // Salsas y Condimentos - BESTSELLER
             { id: 8, name: "Bidon de Soya 5 lts", price: 7500, category: "salsas", stock: 5, unit: "5L", image: "images/products/soya-pedregal-5litros.png"},
@@ -435,25 +437,26 @@
             { id: 10, name: "Sachet de Soya x unidad", price: 100, category: "salsas", stock: 300, unit: "unidad", image: "images/products/sachet-de-soya-1u.jpg" },            
             { id: 54, name: "Sachets de Soya del Pedregal", price: 3300, category: "salsas", stock: 10, unit: "pack", image: "images/products/soya-sachets-pedregal.png", new: true },            
             { id: 43, name: "Sachet de Salsa Acevichada", price: 4500, category: "salsas", stock: 10, unit: "5L", image: "images/products/salsa-acevichada.jpeg", new: true }, 
-            { id: 44, name: "Salsa Agridulce 1 Litro", price: 6500, category: "salsas", stock: 2, unit: "1L", image: "images/products/salsa-agridulce-1lt.jpg" },           
+            { id: 44, name: "Salsa Agridulce 1 Litro", price: 6500, category: "salsas", stock: 0, unit: "1L", image: "images/products/salsa-agridulce-1lt.jpg" },           
             { id: 50, name: "Salsa Teriyaki 1 Litro", price: 6500, category: "salsas", stock: 4, unit: "1L", image: "images/products/salsa-teriyaki-1lt.png" },                          
             
             //Pankos
             { id: 61, name: "Combo 1 kg (Temura + Panko) ", price: 7000, category: "Pankos", stock: 2, unit: "kg", image: "images/products/tempura-panko.jpg"},
             { id: 62, name: "Tempura Mayamoto 1 Kg", price: 4200, category: "Pankos", stock: 4, unit: "kg", image: "images/products/tempura-mayamoto-1kg.jpg"},            
-            { id: 65, name: "Panko Amarillo Kaizen 1 Kg", price: 3500, category: "Pankos", stock: 10, unit: "kg", image: "images/products/panko-amarillo-kaizen.jpg", new: true },
+            { id: 65, name: "Panko Amarillo Kaizen 1 Kg", price: 3500, category: "Pankos", stock: 10, unit: "kg", image: "images/products/panko-amarillo-kaizen.jpg", new: true },            
             { id: 31, name: "Panko Amarillo Yumart 1 Kg", price: 3800, category: "Pankos", stock: 10, unit: "kg", image: "images/products/panko-amarillo-yumart.png", bestseller: true },
             { id: 64, name: "Panko Blanco 1 Kg", price: 3800, category: "Pankos", stock: 10, unit: "kg", image: "images/products/panko-blanco.png", new: true },
-            { id: 63, name: "Panko Amarillo 500gr", price: 2500, category: "Pankos", stock: 3, unit: "gr", image: "images/products/panko-500gr.webp"}, 
+            { id: 63, name: "Panko Amarillo 500gr", price: 2500, category: "Pankos", stock: 3, unit: "gr", image: "images/products/panko-500gr.webp"},
+             
             
             //Conservas
             { id: 13, name: "Vinagre de Manzana 5 Litros", price: 4900, category: "conservas", stock: 4, unit: "5L", image: "images/products/vinagre-manzana-5-lt.jpg" },
-            { id: 67, name: "Vinagre Blanco 5 Litros", price: 4500, category: "conservas", stock: 4, unit: "5L", image: "images/products/vinagre-blanco-5lts.webp" },
-            { id: 69, name: "Vinagre de Manzana 500 cc", price: 1000, category: "arroz", stock: 3, unit: "cc", image: "images/products/vinagre-manzana-500cc.png", new: true },
+            { id: 67, name: "Vinagre Blanco 5 Litros", price: 4500, category: "conservas", stock: 0, unit: "5L", image: "images/products/vinagre-blanco-5lts.webp" },
+            { id: 69, name: "Vinagre de Manzana 500 cc", price: 1000, category: "arroz", stock: 0, unit: "cc", image: "images/products/vinagre-manzana-500cc.png", new: true },
             { id: 32, name: "Choclito cocktail Doña Alicia 425gr", price: 1600, category: "conservas", stock: 20, unit: "gr", image: "images/products/choclitos-cocktail-dona-alicia.jpg"},
             { id: 33, name: "Palmito rodajas El Buho 400gr", price: 1800, category: "conservas", stock: 10, unit: "gr", image: "images/products/palmito-rodajas-elbuho.png"},           
             { id: 34, name: "Palmito mitades El Buho 800gr", price: 3500, category: "conservas", stock: 4, unit: "gr", image: "images/products/palmito-rodajas-elbuho.png"},
-            { id: 41, name: "Champiñones laminados 400gr San Ambrosio", price: 1600, category: "conservas", stock: 2, unit: "gr", image: "images/products/champiñon-sanambrosio.png"},
+            { id: 41, name: "Champiñones laminados 400gr San Ambrosio", price: 1600, category: "conservas", stock: 0    , unit: "gr", image: "images/products/champiñon-sanambrosio.png"},
             { id: 49, name: "Champiñones laminados 400gr Doña Alicia", price: 1600, category: "conservas", stock: 12, unit: "gr", image: "images/products/champinon-laminado-dona-alicia-400gr.png"},
             { id: 42, name: "Champiñones laminados 2840gr", price: 6000, category: "conservas", stock: 6, unit: "gr", image: "images/products/champinon-laminado-dona-alicia.png"},
             
@@ -461,6 +464,7 @@
             // Utensilios  
             { id: 35, name: "Film Alusa 300 metros", price: 7500, category: "utensilios", stock: 15, unit: "rollo", image: "images/products/film-alusa.png" },
             { id: 36, name: "Papel Aluminio 100 metros", price: 7500, category: "utensilios", stock: 3, unit: "rollo", image: "images/products/papel-aluminio.png" },
+            { id: 75, name: "Papel Aluminio 5 metros", price: 1000, category: "utensilios", stock: 3, unit: "rollo", image: "images/products/aluminio-5mts.webp" },
             { id: 37, name: "Papel Antigrasa x 50 unid", price: 1800, category: "utensilios", stock: 8, unit: "pack", image: "images/products/papel-antigrasa.jpeg" },             
             { id: 38, name: "Palitos Sushi x 100 unidades", price: 2500, category: "utensilios", stock: 6, unit: "pack", image: "images/products/palitos-sushi.webp" },
             { id: 39, name: "Esterilla Plana", price: 1500, category: "utensilios", stock: 2, unit: "rollo", image: "images/products/esterilla-plana.jpeg" },
@@ -558,7 +562,8 @@
                         <div class="p-4">
                             <span class="text-xs font-medium text-gray-400 uppercase tracking-wide">${product.category}</span>
                             <h4 class="font-semibold text-gray-800 mt-1 text-sm md:text-base leading-tight line-clamp-2 min-h-[2.5rem]">${product.name}</h4>
-                            <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-baseline gap-2 mt-2">
+                                ${product.previousPrice != null ? `<del class="text-base text-gray-500">${formatPrice(product.previousPrice)}</del>` : ''}
                                 <span class="text-xl font-bold text-primary">${formatPrice(product.price)}</span>
                             </div>
                             <div class="mt-2">
